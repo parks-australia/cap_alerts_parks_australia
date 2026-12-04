@@ -35,6 +35,6 @@
     }
   ],
   "require": {
-    "drupal/cap_alerts": "3.0.x-dev"
+    "drupal/cap_alerts": "3.x-dev"
   }
 }
