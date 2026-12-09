@@ -24,7 +24,7 @@
       "type": "package",
       "package": {
         "name": "drupal/cap_alerts_parks_australia",
-        "version": "1.0.0",
+        "version": "1.0.0-alpha1",
         "type": "drupal-module",
         "source": {
           "url": "https://github.com/parks-australia/cap_alerts_parks_australia.git",
@@ -35,6 +35,7 @@
     }
   ],
   "require": {
-    "drupal/cap_alerts": "3.x-dev"
+    "drupal/cap_alerts": "^3.1@alpha",
+    "drupal/cap_alerts_cap_au_std": "^1.0.0@alpha"
   }
 }
